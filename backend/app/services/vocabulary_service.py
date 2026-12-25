@@ -1,6 +1,6 @@
 def find_word(vocabulary, word):
     for item in vocabulary:
-        if item["word"].lower() == word.lower():
+        if item["word"].strip().lower() == word.strip().lower():
             return item
     return None
 
@@ -17,3 +17,10 @@ def search_words(vocabulary, query):
         if clean_query in item["word"].lower():
             results.append(item)
     return results
+
+def add_word(vocabulary, new_word):
+    if find_word(vocabulary, new_word["word"]) is not None:
+        return False
+
+    vocabulary.append(new_word)
+    return True
