@@ -1,8 +1,8 @@
-﻿# Deutsch AI
+﻿# MelnIQ Languages
 
 ## Project Description
 
-Deutsch AI is a language learning application developed with Python.
+MelnIQ Languages (formerly Deutsch AI) is a multilingual language learning application developed with Python, designed to support personalized AI-assisted learning.
 
 ## Current Features
 
