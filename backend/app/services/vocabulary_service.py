@@ -19,7 +19,15 @@ def search_words(vocabulary, query):
     return results
 
 def add_word(vocabulary, new_word):
-    if find_word(vocabulary, new_word["word"]) is not None:
+    if not isinstance(new_word, dict):
+        return False
+
+    word = new_word.get("word")
+
+    if not isinstance(word, str) or not word.strip():
+        return False
+
+    if find_word(vocabulary, word) is not None:
         return False
 
     vocabulary.append(new_word)

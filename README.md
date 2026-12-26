@@ -57,11 +57,29 @@ python backend/app/practice_day17.py
 - Created five automated tests using assert.
 - All five tests passed successfully.
 
+### Day 19 – Vocabulary Management
+
+- Implemented vocabulary entry creation.
+- Added duplicate prevention.
+- Reused existing vocabulary search functionality.
+- All 3 new tests passed successfully.
+
+### Day 20 – Vocabulary Data Validation
+
+- Implemented validation of vocabulary records.
+- Added data type validation using isinstance().
+- Added safe dictionary value retrieval using get().
+- Rejected empty words, whitespace-only input, and invalid data types.
+- Preserved existing duplicate prevention functionality.
+- Created 8 additional automated tests.
+- All 16 current regression and validation tests passed successfully.
+
 ### Next Steps
 
+- Implement vocabulary editing and deletion.
+- Improve multilingual vocabulary management.
+- Support words with multiple meanings.
 - Expand automated testing.
-- Improve vocabulary management.
-- Continue developing the Python backend.
 
 ## Current Development Status
 
