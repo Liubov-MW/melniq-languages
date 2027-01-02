@@ -74,6 +74,15 @@ python backend/app/practice_day17.py
 - Created 8 additional automated tests.
 - All 16 current regression and validation tests passed successfully.
 
+### Day 21 – Vocabulary Lookup by ID
+
+- Introduced unique IDs for vocabulary entries.
+- Implemented find_word_by_id().
+- Added support for retrieving different meanings of the same word by ID.
+- Improved handling of missing ID fields.
+- Created four automated tests.
+- All four tests passed successfully.
+
 ### Next Steps
 
 - Implement vocabulary editing and deletion.

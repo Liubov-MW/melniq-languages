@@ -32,3 +32,9 @@ def add_word(vocabulary, new_word):
 
     vocabulary.append(new_word)
     return True
+
+def find_word_by_id(vocabulary, word_id):
+    for item in vocabulary:
+        if item.get("id") == word_id:
+            return item
+    return None
